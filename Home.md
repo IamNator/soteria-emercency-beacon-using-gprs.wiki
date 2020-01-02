@@ -1,6 +1,6 @@
 Welcome to the soteria wiki!
 # Soteria
-#### This project designs a device that communicates with a server through gprs(2g) through MQTT communication protocol.
+#### This project designs a device that communicates with a server through gprs(2g) using MQTT communication protocol.
 
 ##  Parts
 * Arduino uno
